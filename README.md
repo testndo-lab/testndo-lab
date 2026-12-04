@@ -1,16 +1,13 @@
-## Hi there 👋
+# Testndo
 
-<!--
-**testndo-lab/testndo-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Digital products, built and proven.
 
-Here are some ideas to get you started:
+Testndo is a digital transformation company in Egypt offering mobile app and website development, UI/UX design, software testing/QA and security testing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Website: https://www.testndo.com
+- Services: https://www.testndo.com/industries
+- About: https://www.testndo.com/about
+- Contact: contact@testndo.com
+- Articles: https://dev.to/testndo and https://medium.com/@testndo
+- Clutch: https://clutch.co/profile/testndo
+- Location: New Cairo, Egypt
